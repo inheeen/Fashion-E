@@ -120,7 +120,7 @@ button, a {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   column-gap: 20px;
-  margin-bottom: 32px;
+  margin-bottom: 80px;
 }
 
 .second-section__catalog-btn {
@@ -149,4 +149,19 @@ button, a {
 
 .third-section__title {
   margin-bottom: 64px ;
+}
+
+.third-section__cards-box {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(200px, 1fr));
+  gap: 20px;
+  overflow-x: auto;
+  width: 100%;
+  min-width: min-content; /* ключевое свойство */
+}
+
+.third-section__card-description {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 20px;
 }
